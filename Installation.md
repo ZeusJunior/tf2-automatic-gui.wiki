@@ -18,7 +18,7 @@ Git should already be installed, check if it is by opening the terminal and usin
 
 Download from https://nodejs.org/.
 
-# Downloading the bot
+# Downloading the GUI
 
 Once Git is insalled, open a terminal and navigate to the location where you want the gui to be. You can move the folder later on if you wish to do so. Write `cd Desktop` in the console and hit enter, then you should see it says something like `C:\Users\<Your Username>\Desktop>`. Then use the command `git clone https://github.com/ZeusJunior/tf2-automatic-gui.git`. Once it is done, the gui is available in a new folder called `tf2-automatic-gui`.
 

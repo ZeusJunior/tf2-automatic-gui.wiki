@@ -24,4 +24,4 @@ Once Git is insalled, open a terminal and navigate to the location where you wan
 
 # Installing modules
 
-Simply doubleclick the `install.bat` file. When done, head over to (usage)[]
+Simply doubleclick the `install.bat` file. When done, head over to [usage](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage)

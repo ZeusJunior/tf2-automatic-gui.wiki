@@ -1,0 +1,27 @@
+# Using the GUI
+
+* [Adding items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#adding-items)
+* [Changing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#changing-items)
+* [Removing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#removing-items)
+
+
+Doubleclicking the `start.bat` file will open up a terminal and when it is done doing its things, it will automatically open a web browser where you will see this page: ![](https://i.gyazo.com/37fb83f69c58e4500e57603d05c5957e.png)
+I will use the `Mann Co. Supply Crate Key` for all examples below
+
+## Adding items
+You can add items using their SKU, their full name, or their https://backpack.tf/ stats page. Seperate items by a new line like so:
+![](https://i.gyazo.com/0afc635bdfd56b006872b99c2e24a1d2.png)
+After clicking `Add`, you will see this page: ![](https://i.gyazo.com/3534c2225dd75988755c03cf1f61f2c4.png)
+ 
+Currently, using the GUI, you are only able to add items that have a price on https://prices.tf/. A feature where you are able to add any item, even if not autopriced, will be added in the future.
+
+## Changing items
+After having added your items, you can also change their prices. Do this by clicking on the item row. This will show a popup where you are able to change any info / prices. I think this speaks for itself
+![](https://i.gyazo.com/715e4fa888cb42248cb57ef6c2c2fb5b.png)
+
+## Removing items
+You can remove items from your pricelist in two ways.  
+1. By clicking `Delete all items`, this will show an extra confirmation popup asking if you're sure.  
+2. By selecting the item in the items list and clicking `Delete selected` like so:  
+![](https://i.gyazo.com/87bbda68e49ad54f2cd1105bfb9f5415.png)  
+Please be aware that the second option does **NOT** have an extra confirmation asking if you're sure.

@@ -6,7 +6,7 @@
 * [Removing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#removing-items)
 
 ## Configuration
-You should already have installed your tf2-automatic bot and run it atleast once, if you haven't, please find out how to do that first [here](https://github.com/Nicklason/tf2-automatic/wiki)  
+You should already have installed your tf2-automatic bot and have run it atleast once, if you haven't, please find out how to do that first [here](https://github.com/Nicklason/tf2-automatic/wiki)  
 
 Before starting up, you should move your pricelist file from the bots folder (located at `/files/{yourusername}/pricelist.json`), to the GUI's config folder. Simply copy and paste or move it there.  
 When you are done, move your pricelist file from the config folder back to the bots folder.  

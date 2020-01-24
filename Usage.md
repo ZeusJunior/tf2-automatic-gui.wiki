@@ -13,13 +13,16 @@ When you are done, move your pricelist file from the config folder back to the b
 
 It is OPTIONAL to use a https://prices.tf/ API key by adding it to the config file located in `/config/config.json`. If you want one, ask Nicklason in the [Discord server](https://discord.tf2automatic.com/) 
 
-Doubleclicking the `start.bat` file will open up a terminal and when it is done doing its things, it will automatically open a web browser where you will see this page: ![](https://i.gyazo.com/37fb83f69c58e4500e57603d05c5957e.png)
-I will use the `Mann Co. Supply Crate Key` for all examples below
+Doubleclicking the `start.bat` file will open up a terminal and when it is done doing its things, it will automatically open a web browser where you will see this page:  
+![](https://i.gyazo.com/37fb83f69c58e4500e57603d05c5957e.png)  
+I will use the `Mann Co. Supply Crate Key` for all examples below  
 
 ## Adding items
 You can add items using their SKU, their full name, or their https://backpack.tf/ stats page. Seperate items by a new line like so:
-![](https://i.gyazo.com/0afc635bdfd56b006872b99c2e24a1d2.png)
-After clicking `Add`, you will see this page: ![](https://i.gyazo.com/3534c2225dd75988755c03cf1f61f2c4.png)
+![](https://i.gyazo.com/0afc635bdfd56b006872b99c2e24a1d2.png)  
+After clicking `Add`, you will see this page:  
+![](https://i.gyazo.com/3534c2225dd75988755c03cf1f61f2c4.png)  
+It is also possible to add an item list using the https://backpack.tf/ select markdown: http://prntscr.com/qse3b1 http://prntscr.com/qse3h6 . You do not have to remove "with x and x parts" or "painted pink", the GUI does that for you.
  
 Currently, using the GUI, you are only able to add items that have a price on https://prices.tf/. A feature where you are able to add any item, even if not autopriced, will be added in the future.
 

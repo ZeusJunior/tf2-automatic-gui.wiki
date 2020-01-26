@@ -11,7 +11,7 @@ You should already have installed your tf2-automatic bot and have run it atleast
 Before starting up, you should move your pricelist file from the bots folder (located at `/files/{yourusername}/pricelist.json`), to the GUI's config folder. Simply copy and paste or move it there.  
 When you are done, move your pricelist file from the config folder back to the bots folder.  
 
-It is OPTIONAL to use a https://prices.tf/ API key by adding it to the config file located in `/config/config.json`. If you want one, ask Nicklason in the [Discord server](https://discord.tf2automatic.com/) 
+It is OPTIONAL to use a https://prices.tf/ API key by renaming `/config/template.config.json` to `/config/config.json` and adding the API key. If you want one, ask Nicklason in the [Discord server](https://discord.tf2automatic.com/) 
 
 Doubleclicking the `start.bat` file will open up a terminal and when it is done doing its things, it will automatically open a web browser where you will see this page:  
 ![](https://i.gyazo.com/37fb83f69c58e4500e57603d05c5957e.png)  

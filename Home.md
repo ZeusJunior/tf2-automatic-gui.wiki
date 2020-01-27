@@ -8,3 +8,4 @@ This wiki goes through the few simple steps of setting up the GUI and using it t
 - add to automatic as a whole (if Glen gets around making plugins secure)  
 - full blown bot manager  
 - gui cli manager for updates, installs & run  
+- No price found request a new one (only with api token)

@@ -2,6 +2,7 @@
 
 * [Configuration](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#configuration)
 * [Adding items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#adding-items)
+* [Adding non-autopriced items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#adding-non-autopriced-items)
 * [Changing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#changing-items)
 * [Removing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#removing-items)
 
@@ -23,8 +24,11 @@ You can add items using their SKU, their full name, or their https://backpack.tf
 After clicking `Add`, you will see this page:  
 ![](https://i.gyazo.com/3534c2225dd75988755c03cf1f61f2c4.png)  
 It is also possible to add an item list using the https://backpack.tf/ select markdown: http://prntscr.com/qse3b1 http://prntscr.com/qse3h6 . You do not have to remove "with x and x parts" or "painted pink", the GUI does that for you.
- 
-Currently, using the GUI, you are only able to add items that have a price on https://prices.tf/. A feature where you are able to add any item, even if not autopriced, will be added in the future.
+
+## Adding non-autopriced items
+(Available in 1.5.0, current is 1.4.0. Adding the wiki guide early)  
+Adding items that are not currently autopriced by https://prices.tf/ is also possible. It works the exact same way as adding items normally, except you have to add prices. You can do this by clicking "Add single item" in the navbar  
+![](https://i.gyazo.com/d7b3ca1a4398cb307dd396cc0dd65524.png)
 
 ## Changing items
 After having added your items, you can also change their prices. Do this by clicking on the item row. This will show a popup where you are able to change any info / prices. I think this speaks for itself

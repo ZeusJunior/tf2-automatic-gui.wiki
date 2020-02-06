@@ -26,7 +26,6 @@ After clicking `Add`, you will see this page:
 It is also possible to add an item list using the https://backpack.tf/ select markdown: http://prntscr.com/qse3b1 http://prntscr.com/qse3h6 . You do not have to remove "with x and x parts" or "painted pink", the GUI does that for you.
 
 ## Adding non-autopriced items
-(Available in 1.5.0. Currently being tested, current version is 1.4.0. Adding the wiki guide early)  
 Adding items that are not currently autopriced by https://prices.tf/ is also possible. It works the exact same way as adding items normally, except you have to add prices. You can do this by clicking "Add single item" in the navbar  
 ![](https://i.gyazo.com/d7b3ca1a4398cb307dd396cc0dd65524.png)
 

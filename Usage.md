@@ -1,39 +1,97 @@
 # Using the GUI
 
-* [Configuration](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#configuration)
-* [Adding items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#adding-items)
-* [Adding non-autopriced items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#adding-non-autopriced-items)
-* [Changing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#changing-items)
-* [Removing items](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage#removing-items)
+* [Configuration](#configuration)
+* [Adding items](#adding-items)
+* [Editing items](#editing-items)
+* [Removing items](#removing-items)
+* [Trades tab](#trades-tab)
+* [Profit tab](#profit-tab)
 
 ## Configuration
-You should already have installed your tf2-automatic bot and have run it atleast once, if you haven't, please find out how to do that first [here](https://github.com/Nicklason/tf2-automatic/wiki)  
 
-Before starting up, you should move your pricelist file from the bots folder (located at `/files/{yourusername}/pricelist.json`), to the GUI's config folder. Simply copy and paste or move it there.  
-When you are done, move your pricelist file from the config folder back to the bots folder.  
+You should already have installed your tf2-automatic bot and have run it atleast once. If you haven't, please do that [first](https://github.com/Nicklason/tf2-automatic/wiki).
 
-Doubleclicking the `start.bat` file will open up a terminal and when it is done doing its things, it will automatically open a web browser where you will see this page:  
-![](https://i.gyazo.com/37fb83f69c58e4500e57603d05c5957e.png)  
-I will use the `Mann Co. Supply Crate Key` for all examples below  
+Before starting the GUI, you should stop your bot and move its pricelist file from the files folder (located at `/tf2-automatic/files/{botusername}/pricelist.json`) to the GUI's config folder (`/tf2-automatic-gui/config/`. Simply copy and paste or move it there.
+
+Double-clicking the `start.bat` file will open up a terminal window and when it is done setting up, it will automatically open your default browser where you will see this page:  
+![](https://i.imgur.com/1Z3CtBR.png)
+
+This is the home page for the GUI, you can access it at any time by clicking `Home` or the `TF2-Automatic` text in the navigation bar at the top.
+
+When you are done adding items, move the updated pricelist file from the config folder back to the bot's files folder and restart your bot for the updated pricelist to take effect.
+
+The [trades tab](#trades-tab) and [profit tab](#protfit-tab) will require your bot to have received or sent trades as it uses the `polldata.json` file, located at the same place as your `pricelist.json` file. This should also be placed in `/tf2-automatic-gui/config/` folder if you wish to use these features. This doesn't need to placed back with your bot at the end of a GUI session.
 
 ## Adding items
-You can add items using their SKU, their full name, or their https://backpack.tf/ stats page. Seperate items by a new line like so:
-![](https://i.gyazo.com/0afc635bdfd56b006872b99c2e24a1d2.png)  
-After clicking `Add`, you will see this page:  
-![](https://i.gyazo.com/3534c2225dd75988755c03cf1f61f2c4.png)  
-It is also possible to add an item list using the https://backpack.tf/ select markdown: http://prntscr.com/qse3b1 http://prntscr.com/qse3h6 . You do not have to remove "with x and x parts" or "painted pink", the GUI does that for you.
 
-## Adding non-autopriced items
-Adding items that are not currently autopriced by https://prices.tf/ is also possible. It works the exact same way as adding items normally, except you have to add prices. You can do this by clicking "Add single item" in the navbar  
-![](https://i.gyazo.com/d7b3ca1a4398cb307dd396cc0dd65524.png)
+**I will use the `Mann Co. Supply Crate Key` for all the examples below. Although it will work with any other item.**
 
-## Changing items
-After having added your items, you can also change their prices. Do this by clicking on the item row. This will show a popup where you are able to change any info / prices. I think this speaks for itself
-![](https://i.gyazo.com/715e4fa888cb42248cb57ef6c2c2fb5b.png)
+You can add an item using any one of the attributes below:
+
+* SKU.
+* Full name.
+* backpack.tf/stats page. 
+
+### Singular additions
+
+Type the item's name into the `Name` box and select the item from the drop-down menu. This will also work with unusual effects, killstreaks, australium etc.
+
+![](https://i.imgur.com/DjQI17A.png)
+
+Items can also have their pricing changed here, along with their limits and intents (see [editing items](#editing-items) for more info).
+
+### Bulk additions
+
+Click "Bulk Add" and in the popup type the items you wish to add. Separate items using a new line like so:
+
+![](https://imgur.com/dTsLEnK.png)
+  
+**NB:** It is also possible to add an item list using the backpack.tf select markdown: (http://prntscr.com/qse3b1 http://prntscr.com/qse3h6). You do not have to remove "with x and x parts" or "painted pink", the GUI does that for you.
+
+### Non-autopriced items
+
+Adding unpriced items from https://prices.tf is also possible. It works largely the same, except you have to manually add the item's price (remember to disable the autoprice toggle):
+
+![](https://imgur.com/0Lv4GiR.png)
+
+After clicking `Add`/`Save` on either menu and waiting for the items to be priced, you will see the following page:  
+
+![](https://imgur.com/fRS20r0.png)
+You can toggle list view using the buttons at the top 
+![](https://i.imgur.com/HMCROPi.png) 
+Clicking the **SKU** in the list view or an items popup page, will open that items backpack.tf stats page in a new tab.
+
+## Editing items
+
+After adding an item, you can also change its price from the home screen by clicking the item you wish to edit. This will show a popup where you can change any info/prices. I think this speaks for itself:
+![](https://imgur.com/A1lovti.png)
 
 ## Removing items
-You can remove items from your pricelist in two ways.  
-1. By clicking `Delete all items`, this will show an extra confirmation popup asking if you're sure.  
-2. By selecting the item in the items list and clicking `Delete selected` like so:  
-![](https://i.gyazo.com/87bbda68e49ad54f2cd1105bfb9f5415.png)  
-Please be aware that the second option does **NOT** have an extra confirmation asking if you're sure.
+
+You can remove items from your price list in three ways.  
+1. By clicking on an item, and then "Delete item".
+2. By clicking "Delete all items".
+3. By clicking "Select multiple items" and then selecting the items you want to delete and then clicking "Delete selected" like so:  
+
+![](https://imgur.com/6srWG57.png)
+![](https://imgur.com/ni0EE6G.png)
+
+Option 2 and 3 show an extra confirmation popup asking if you are sure.
+
+## Trades Tab
+
+The trades tab shows the bot's most recent trades their total value, contents, timestamp, ID and partner ID: 
+
+![](https://imgur.com/oeQ81iQ.png)
+
+* Trades can be searched either by trade ID or partner ID. 
+* Trades can be ordered from `newest -> oldest` or from `oldest -> newest`.
+* Failed trades can be ignored using the "Accepted only toggle".
+
+## Profit Tab
+
+The profit tab can be used to view your bot's profits over a specific interval:
+
+![](https://imgur.com/RQT9qMQ.png)
+
+It shows your total profit, profit over your interval, number of trades, overpay, and a graph over time of profit. This is pretty self-explanatory.

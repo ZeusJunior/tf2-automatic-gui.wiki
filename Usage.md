@@ -19,7 +19,7 @@ Double-clicking the `start.bat` file will open up a terminal window and when it 
 
 This is the home page for the GUI, you can access it at any time by clicking `Home` or the `TF2-Automatic` text in the navigation bar at the top.
 
-When you are done adding items, move the updated pricelist file from the config folder back to the bot's files folder and restart your bot for the updated pricelist to take effect.
+When you are done adding items, move the updated pricelist file from the config folder back to the bot's files folder and `!restart` your bot for the updated pricelist to take effect.
 
 The [trades tab](#trades-tab) and [profit tab](#protfit-tab) will require your bot to have received or sent trades as it uses the `polldata.json` file, located at the same place as your `pricelist.json` file. This should also be placed in `/tf2-automatic-gui/config/` folder if you wish to use these features. This doesn't need to placed back with your bot at the end of a GUI session.
 

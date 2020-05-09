@@ -11,7 +11,8 @@
 
 You should already have installed your tf2-automatic bot and have run it atleast once. If you haven't, please do that [first](https://github.com/Nicklason/tf2-automatic/wiki).
 
-Before starting the GUI, you should stop your bot and move its pricelist file from the files folder (located at `/tf2-automatic/files/{botusername}/pricelist.json`) to the GUI's config folder (`/tf2-automatic-gui/config/`. Simply copy and paste or move it there.
+Before starting the GUI, you should stop your bot and move its pricelist file from the files folder (located at `/tf2-automatic/files/{botusername}/pricelist.json`) to the GUI's config folder (`/tf2-automatic-gui/config/`. Simply copy and paste or move it there.  
+Don't have a pricelist file? No problem, simply create a `pricelist.json` file in the gui's config folder and add `[]` as only contents.
 
 Double-clicking the `start.bat` file will open up a terminal window and when it is done setting up, it will automatically open your default browser where you will see this page:  
 ![](https://i.imgur.com/1Z3CtBR.png)

@@ -1,4 +1,7 @@
-# [THIS DOES NOT WORK YET]
+# STOP. READ THE BELLOW MESSAGE FIRST
+```diff
+- [THIS DOES NOT WORK YET. FOLLOWING THE CONFIGURATION *NOW* MAKES THE GUI ACCESSIBLE BY ANYONE WHO KNOWS YOUR VPS URL]
+```
 # Download and install required programs
 
 ## Git
@@ -26,8 +29,22 @@ Run the command `npm i` after you've navigated to the bot folder.
 # Configuration
 Configuration on a VPS is a little different
 
+In order for the GUI to access your bots files, you need to make a slight change to the `/tf2-automatic-gui/resources/paths.js` file. Currently the top part of it looks like this:
+```js
+const folders = {
+        config: './config'
+};
+```
+You need to change that to your bots folder. For example if it is installed in the `root` folder:
+```js
+const folders = {
+        config: '/root/tf2-automatic/files/<botusername>'
+};
+```
 The GUI runs on port 3000. You can allow your vps to accept this port by running the command:
 ```
 sudo ufw allow 3000
 ```
+Then start the GUI using PM2 by typing `pm2 start app`, the GUI is now running on your vps and you can access it by going to http://<yourvpsip>:3000/  
+Currently you still need to remember to restart your bot when you are
 When done, head over to [usage](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage). You can skip the `configuration` part there. As it is configured differently on VPS

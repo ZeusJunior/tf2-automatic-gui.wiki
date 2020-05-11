@@ -26,6 +26,8 @@ Run the command `npm i` after you've navigated to the bot folder.
 # Configuration
 Configuration on a VPS is a little different
 
--to do-
-
+The GUI runs on port 3000. You can allow your vps to accept this port by running the command:
+```
+sudo ufw allow 3000
+```
 When done, head over to [usage](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage). You can skip the `configuration` part there. As it is configured differently on VPS

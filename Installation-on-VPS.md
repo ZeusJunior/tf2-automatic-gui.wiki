@@ -45,7 +45,7 @@ The GUI runs on port 3000. You can allow your vps to accept this port by running
 ```
 sudo ufw allow 3000
 ```
-Then start the GUI using PM2 by navigating to the GUI folder (`cd tf2-automatic-gui`) and typing `pm2 start app --name GUI`, the GUI is now running on your vps and you can access it by going to http://<yourvpsip>:3000/  
+Then start the GUI using PM2 by navigating to the GUI folder (`cd tf2-automatic-gui`) and typing `pm2 start app --name GUI`, the GUI is now running on your vps and you can access it by going to http://\<yourvpsip\>:3000/  
 Currently you still need to remember to restart your bot when you are done using the gui.  
 
 When done, head over to [usage](https://github.com/ZeusJunior/tf2-automatic-gui/wiki/Usage). You can skip the `configuration` part there. As it is configured differently on VPS
